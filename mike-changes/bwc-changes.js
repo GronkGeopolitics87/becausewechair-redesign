@@ -11,6 +11,7 @@
     "baseline-adjustable-desk-chair": "bwc-chair-11.jpg",
     "modern-contemporary-upscale-chair": "bwc-chair-12.jpg"
 };
+  var RATIOS = {"bwc-chair-07.jpg": 1.3193, "bwc-chair-08.jpg": 1.3205, "bwc-chair-09.jpg": 1.32, "bwc-chair-10.jpg": 1.3203, "bwc-chair-11.jpg": 1.3201, "bwc-chair-12.jpg": 1.3198, "bwc-desk-card.jpg": 1.0}; // height / width
   var DESK = 'easy-assembly-height-adjustable-desk';
   CHAIRS[DESK] = 'bwc-desk-card.jpg';
 
@@ -28,9 +29,7 @@
     var file = CHAIRS[handle];
     if (!file) return;
     $(this).find('img').not('noscript img').first().each(function () {
-      var img = this, probe = new Image();
-      probe.onload = function () { swap(img, probe.src, probe.height / probe.width); };
-      probe.src = base + file;
+      swap(this, base + file, RATIOS[file]);
     });
   });
 
