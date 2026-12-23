@@ -3,7 +3,11 @@
 Covers: chair sizes on Desk Chairs (7-12), one 2x zoom on product photos,
 and the Easy-Assembly desk main photo / photo order.
 
-Not covered: new SitOnIt photos, new colors, grey desk base.
+Not covered by the add-on: new SitOnIt photos, new colors, grey desk base.
+These are product data, so they are made in Shopify admin. `sitonit-images.csv`
+lists the desk and Novo pictures by color (1600px, from SitOnIt's configurator).
+- Desk: add Base Color "Grey" and tops "Grey Elm" and "Classic Linen".
+- Novo: add fabrics Malibu Soot, Malibu Navy, Venice Sandstorm, Venice Mainstream.
 
 Install on a theme copy, never the live theme:
 1. Upload `bwc-changes.js` and every `bwc-*.jpg` as theme assets.
