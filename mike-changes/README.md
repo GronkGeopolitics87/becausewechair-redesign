@@ -1,0 +1,14 @@
+# Changes for becausewechair.com (theme add-on)
+
+Covers: chair sizes on Desk Chairs (7-12), one 2x zoom on product photos,
+and the Easy-Assembly desk main photo / photo order.
+
+Not covered: new SitOnIt photos, new colors, grey desk base.
+
+Install on a theme copy, never the live theme:
+1. Upload `bwc-changes.js` and every `bwc-*.jpg` as theme assets.
+2. In `layout/theme.liquid`, just before `</body>`, add:
+   `<script src="{{ 'bwc-changes.js' | asset_url }}" defer></script>`
+3. Preview the Desk Chairs page and the desk product page.
+
+Tested by injecting the script into the public site's pages in a local browser.
