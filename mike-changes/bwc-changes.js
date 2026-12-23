@@ -1,5 +1,4 @@
-/* Because We Chair changes. Upload as a theme asset with the bwc-*.jpg files, then add before </body> in theme.liquid:
-   <script src="{{ 'bwc-changes.js' | asset_url }}" defer></script> */
+/* Because We Chair changes. See README.md for the two lines to add to theme.liquid. */
 (function ($) {
   var ZOOM = 2; // same zoom on every photo: 2x the size shown on the page
   var base = document.currentScript.src.replace(/bwc-changes\.js.*$/, '');
@@ -29,7 +28,7 @@
     var file = CHAIRS[handle];
     if (!file) return;
     $(this).find('img').not('noscript img').first().each(function () {
-      swap(this, base + file, RATIOS[file]);
+      swap(this, (window.BWC_ASSETS || {})[file] || base + file, RATIOS[file]);
     });
   });
 
